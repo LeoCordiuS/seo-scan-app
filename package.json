@@ -6,7 +6,7 @@
     "scripts": {
         "start": "node server.js",
         "dev": "node server.js",
-        "test": "echo \"Error: no test specified\" && exit 1"
+        "test": "jest"
     },
     "keywords": [
         "seo",
@@ -20,6 +20,12 @@
     "dependencies": {
         "axios": "^1.10.0",
         "cheerio": "^1.1.0",
-        "express": "^5.1.0"
+        "express": "^5.1.0",
+        "express-rate-limit": "^8.2.1",
+        "node-cache": "^5.1.2"
+    },
+    "devDependencies": {
+        "jest": "^30.2.0",
+        "supertest": "^7.2.2"
     }
 }
