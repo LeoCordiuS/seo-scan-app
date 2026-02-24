@@ -29,6 +29,7 @@ function isValidUrl(string) {
 
         return true;
     } catch (_) {
+        // Invalid URL format
         return false;
     }
 }
